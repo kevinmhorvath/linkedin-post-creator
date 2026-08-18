@@ -1,0 +1,12 @@
+{
+  "name": "linkedin-post-creator",
+  "version": "1.0.0",
+  "description": "Drafts polished LinkedIn posts about breaking AI and cybersecurity news in an established practitioner voice — hook-first, news-anchored, fact-checked, with sourced first-comment and hashtag suggestions.",
+  "author": {
+    "name": "Kevin Horvath",
+    "email": "kevin.horvath@gmail.com"
+  },
+  "keywords": ["linkedin", "content", "writing", "ai", "cybersecurity", "social-media"],
+  "homepage": "https://github.com/kevinmhorvath/linkedin-post-creator",
+  "license": "MIT"
+}
